@@ -10,6 +10,23 @@ Play in your browser without an install. The demo includes the full descent and 
 
 > The game source is private. This public repository showcases the game and its development. Fathom Fall is built through the [FishTank](https://github.com/GuppitusMaximus/fish-tank) agent workflow: human direction and approval, with coding agents supporting implementation, QA and releases.
 
+## Gameplay in motion
+
+Fresh captures from **v0.144.7**, recorded **November 11, 2026**. These six-second loops show automatic combat, Sunken Reef exploration and a Sewer camp.
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/media/battle-0.144.7.gif" width="260" alt="Animated v0.144.7 Sewer battle showing tidekin attacks, special moves and changing health bars"></td>
+    <td align="center"><img src="docs/media/exploration-0.144.7.gif" width="260" alt="Animated v0.144.7 Sunken Reef exploration scene with moving water and encounter destinations"></td>
+    <td align="center"><img src="docs/media/camp-0.144.7.gif" width="260" alt="Animated v0.144.7 Sewer camp with resting tidekin, a flickering fire and Delver's Catch"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Automatic battles</sub></td>
+    <td align="center"><sub>Explore the Sunken Reef</sub></td>
+    <td align="center"><sub>Rest and prepare at camp</sub></td>
+  </tr>
+</table>
+
 ## What a run looks like
 
 Begin in the **Delver’s Ledger**. In the browser demo, **Fortune’s Catch** draws your delver and offers starter tidekin to build around. Then choose your route through four ten-floor zones before reaching the Dungeon Heart.
@@ -65,22 +82,35 @@ A victory banks a **Delver’s Soul** for the run. A defeat opens the **Dungeon 
 
 When matchmaking cannot provide an opponent, the game can offer a **Generated Rival** so the run can continue. Choosing that fallback gives up the run’s account rewards; a generated rival is not another player’s recorded run.
 
-## Historical gallery — September 2026 / v0.93.12
+## Screenshots
 
-These images show an earlier version, **v0.93.12, captured September 27, 2026**. They illustrate the game’s visual style; systems, layout and resource displays have changed since then.
+Click a screenshot to open the full-size image.
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/media/floor-0.93.12.png" width="260" alt="Historical September 2026 v0.93.12 exploration scene in the Fry Pits"></td>
-    <td align="center"><img src="docs/media/battle-0.93.12.png" width="260" alt="Historical September 2026 v0.93.12 battle against the Sewer King"></td>
-    <td align="center"><img src="docs/media/camp-0.93.12.png" width="260" alt="Historical September 2026 v0.93.12 Sewer camp interface"></td>
+    <td align="center"><a href="docs/media/exploration-0.144.7.png"><img src="docs/media/exploration-0.144.7.png" width="260" alt="Sunken Reef route choices in Fathom Fall v0.144.7"></a></td>
+    <td align="center"><a href="docs/media/battle-0.144.7.png"><img src="docs/media/battle-0.144.7.png" width="260" alt="Pincerguard, Mudwhisker and Bernie fighting Sewer Rats and a Gelatinous Cube in v0.144.7"></a></td>
+    <td align="center"><a href="docs/media/camp-0.144.7.png"><img src="docs/media/camp-0.144.7.png" width="260" alt="Sewer camp with the Tide Pool, Delver's Catch and provisions in v0.144.7"></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>The Fry Pits — v0.93.12</sub></td>
-    <td align="center"><sub>The Sewer King — v0.93.12</sub></td>
-    <td align="center"><sub>Camp — v0.93.12</sub></td>
+    <td align="center"><sub>Choose your next encounter</sub></td>
+    <td align="center"><sub>Tidekin attacks and special moves</sub></td>
+    <td align="center"><sub>The party at camp</sub></td>
   </tr>
 </table>
+
+<table align="center">
+  <tr>
+    <td align="center"><a href="docs/media/tacklebox-0.144.7.png"><img src="docs/media/tacklebox-0.144.7.png" width="320" alt="The Angler's tacklebox in v0.144.7, with equipment arranged across the party's formation lanes"></a></td>
+    <td align="center"><a href="docs/media/fishing-0.144.7.png"><img src="docs/media/fishing-0.144.7.png" width="320" alt="Delver's Catch in v0.144.7, with a fishing rod and targets in shallow, channel and deep water"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Arrange gear in the tacklebox</sub></td>
+    <td align="center"><sub>Aim a cast in Delver's Catch</sub></td>
+  </tr>
+</table>
+
+Captured from the released game with disposable local run setups. [Capture details](docs/media/README.md).
 
 ## How it is built
 
