@@ -99,7 +99,7 @@ Select a screenshot to open the full-size **v0.144.7** capture.
 
 <table align="center">
   <tr>
-    <td align="center"><a href="docs/media/tacklebox-0.144.7.png"><img src="docs/media/tacklebox-0.144.7.png" width="320" alt="The Angler’s tacklebox with connected gear beneath the three tidekin formation cards"></a></td>
+    <td align="center"><a href="docs/media/tacklebox-0.144.7.png"><img src="docs/media/tacklebox-0.144.7.png" width="320" alt="The Angler’s tacklebox with connected gear beneath the formation cards for Pincerguard, Mudwhisker and Bernie"></a></td>
     <td align="center"><a href="docs/media/fishing-0.144.7.png"><img src="docs/media/fishing-0.144.7.png" width="320" alt="Delver's Catch in v0.144.7, with a fishing rod aimed at rings in three depths of water"></a></td>
   </tr>
   <tr>
