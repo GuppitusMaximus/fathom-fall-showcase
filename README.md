@@ -1,18 +1,16 @@
 # Fathom Fall
 
-**Build a tidekin party, turn your equipment into lasting power, and descend toward the Dungeon Heart.**
+[**Play Fathom Fall in your browser**](https://fathomfall.com/)
 
-Fathom Fall is a portrait-first browser roguelike built with Phaser. Battles unfold automatically; your decisions happen in the party you assemble, the equipment you arrange, the provisions you prepare and the paths you take.
+Fathom Fall is a portrait-first roguelike about building a party of aquatic allies called tidekin. Battles play out automatically. You choose who fights, where to put their gear and when to sacrifice a useful item for a bonus that lasts the rest of the run.
 
-### ▶️ [Play the browser demo at fathomfall.com](https://fathomfall.com)
-
-Play in your browser without an install. The demo includes the full descent and the Dungeon Heart—it no longer ends after the first 20 floors. This page describes **v0.144.7 (November 2026)**.
+The free browser demo takes you all the way to the Dungeon Heart. The December 13, 2026 browser release is **v0.144.14**. [Read the patch notes](https://fathomfall.com/patch-notes/).
 
 > The game source is private. This public repository showcases the game and its development. Fathom Fall is built through the [FishTank](https://github.com/GuppitusMaximus/fish-tank) agent workflow: human direction and approval, with coding agents supporting implementation, QA and releases.
 
 ## Gameplay in motion
 
-Fresh captures from **v0.144.7**, recorded **November 11, 2026**. These six-second loops show automatic combat, Sunken Reef exploration and a Sewer camp.
+These six-second loops were recorded on November 11, 2026 in **v0.144.7**. Watch the party fight on its own, then see two places where you make the next decision.
 
 <table align="center">
   <tr>
@@ -21,9 +19,9 @@ Fresh captures from **v0.144.7**, recorded **November 11, 2026**. These six-seco
     <td align="center"><img src="docs/media/camp-0.144.7.gif" width="260" alt="Animated v0.144.7 Sewer camp with resting tidekin, a flickering fire and Delver's Catch"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Automatic battles</sub></td>
-    <td align="center"><sub>Explore the Sunken Reef</sub></td>
-    <td align="center"><sub>Rest and prepare at camp</sub></td>
+    <td align="center"><sub>Watch the tidekin trade attacks</sub></td>
+    <td align="center"><sub>Choose an encounter in Sunken Reef</sub></td>
+    <td align="center"><sub>Fish or regroup at Sewer camp</sub></td>
   </tr>
 </table>
 
@@ -50,7 +48,7 @@ flowchart TD
 
 The route draws from **The Sewers, The Fry Pits, Sunken Reef, Bone Crypts, The Pale Delta, The Underdeep, The Gilded Vaults, Molten Forge, Frozen Abyss** and **The Hive**. The final **Dungeon Heart** brings the total to eleven zone themes; you do not visit them all in one run.
 
-The Heart is a repeating final challenge, rather than a fixed finish at floor 50. Your accumulated rival victories and defeats determine whether you escape or are devoured.
+The Heart repeats until your accumulated rival victories and defeats determine whether you escape or are devoured. The four zone-ending battles count toward that outcome.
 
 ## Three delvers, three ways to build
 
@@ -84,11 +82,11 @@ When matchmaking cannot provide an opponent, the game can offer a **Generated Ri
 
 ## Screenshots
 
-Click a screenshot to open the full-size image.
+Select a screenshot to open the full-size **v0.144.7** capture.
 
 <table align="center">
   <tr>
-    <td align="center"><a href="docs/media/exploration-0.144.7.png"><img src="docs/media/exploration-0.144.7.png" width="260" alt="Sunken Reef route choices in Fathom Fall v0.144.7"></a></td>
+    <td align="center"><a href="docs/media/exploration-0.144.7.png"><img src="docs/media/exploration-0.144.7.png" width="260" alt="Three encounter destinations, including the Cook, in the flooded Sunken Reef"></a></td>
     <td align="center"><a href="docs/media/battle-0.144.7.png"><img src="docs/media/battle-0.144.7.png" width="260" alt="Pincerguard, Mudwhisker and Bernie fighting Sewer Rats and a Gelatinous Cube in v0.144.7"></a></td>
     <td align="center"><a href="docs/media/camp-0.144.7.png"><img src="docs/media/camp-0.144.7.png" width="260" alt="Sewer camp with the Tide Pool, Delver's Catch and provisions in v0.144.7"></a></td>
   </tr>
@@ -101,16 +99,16 @@ Click a screenshot to open the full-size image.
 
 <table align="center">
   <tr>
-    <td align="center"><a href="docs/media/tacklebox-0.144.7.png"><img src="docs/media/tacklebox-0.144.7.png" width="320" alt="The Angler's tacklebox in v0.144.7, with equipment arranged across the party's formation lanes"></a></td>
-    <td align="center"><a href="docs/media/fishing-0.144.7.png"><img src="docs/media/fishing-0.144.7.png" width="320" alt="Delver's Catch in v0.144.7, with a fishing rod and targets in shallow, channel and deep water"></a></td>
+    <td align="center"><a href="docs/media/tacklebox-0.144.7.png"><img src="docs/media/tacklebox-0.144.7.png" width="320" alt="The Angler’s tacklebox with connected gear beneath the three tidekin formation cards"></a></td>
+    <td align="center"><a href="docs/media/fishing-0.144.7.png"><img src="docs/media/fishing-0.144.7.png" width="320" alt="Delver's Catch in v0.144.7, with a fishing rod aimed at rings in three depths of water"></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>Arrange gear in the tacklebox</sub></td>
+    <td align="center"><sub>Link gear for the Angler’s party</sub></td>
     <td align="center"><sub>Aim a cast in Delver's Catch</sub></td>
   </tr>
 </table>
 
-Captured from the released game with disposable local run setups. [Capture details](docs/media/README.md).
+The gallery uses representative local runs from the November release. [Capture details](docs/media/README.md).
 
 ## How it is built
 
